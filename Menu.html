@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Chatgpt bootstrap cdn jawascript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous" />
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"
+    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+    integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+    crossorigin="anonymous"></script>
+  <title>Document</title>
+  <!-- Bootstrap cdn 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+  <!-- Banner font  -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" />
+
+  <!-- Again font awesome cdns not working then this -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+  </style>
+
+  <!-- Banner font  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet" />
+  <style>
+    #ccd {
+      background-image: url('menubanner.png');
+    }
+    
+
+    @media (max-width: 768px) {
+      #ccd {
+        background-image: url('sbannermenu.png');
+      }
+
+    }
+    
+    @media (max-width: 347px) {
+      .hrlinee{
+        margin-top: 60px;
+      }
+      
+    }
+  </style>
+</head>
+
+<body>
+  <div class="navv">
+    <div>
+      <img src="logo.svg" alt="Frozen Flakes Logo" width="120px" />
+    </div>
+    <div class="navlinks">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/About.html">About Us</a></li>
+      <li><a href="/Menu.html" style="color: #ff1b59">Menu</a></li>
+      <li><a href="/product.html" >Products</a></li>
+      <li><a href="/Feedback.html">Feedback</a></li>
+    </div>
+    <div class="bb">
+      <button class="btns">Contact Us</button>
+      <button class="btns">Register</button>
+      <span class="menuu"><i class="fa-solid fa-bars fa-2xl" onclick="myFunction()" style="color: #ff1b59"></i></span>
+    </div>
+  </div>
+  <div class="mobnav" id="nav">
+    <div>
+      <img src="slogo.png" style="width: 50px" />
+    </div>
+    <br />
+    <div>
+      <a href="/index.html"><i class="fa-regular fa-house fa-sm"></i>Home</a>
+    </div>
+    <hr />
+    <div>
+      <a href="/About.html"><i class="fa-solid fa-circle-info fa-sm"></i> About Us</a>
+    </div>
+    <hr />
+    <div>
+    <a href="/Menu.html" style="color: #ff0000"><i class="fa-solid fa-table-cells-large fa-sm"></i>Menu</a>
+    </div>
+    <hr />
+    <div>
+    <a href="/product.html"><i class="fa-solid fa-cart-shopping fa-sm"></i>Products</a>
+    </div>
+    <hr />
+    <div>
+    <a href="/Feedback.html"><i class="fa-regular fa-message fa-sm"></i>Feedback</a>
+    </div>
+    <hr />
+    <button class="btn4">Contact Us</button>
+    <button class="btn4">Register</button>
+  </div>
+
+  <!-- Banner section -->
+  <section class="abanner" id="ccd">
+    <div class="circle-container">
+      <div class="circle">
+        <h2>Menu</h2>
+        <p>Home / Menu</p>
+      </div>
+
+      <!-- Curved lines -->
+      <div class="curve curve-bottom"></div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-12 flex justify-content-center text-center text-secondary">
+        <h2 style="font-weight: 500;">Explore Our Menu</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chatgpt ka code  -->
+  <section class="container-fluid" style="background-color: #FFE8EA; border-radius: 30px;">
+    <div class="container">
+      <div class="row">
+        <!-- 🔹 Header Row -->
+        <div class="col-12 d-flex justify-content-around align-items-center text-center flex-wrap">
+          <img src="Vector (1).png" class="cloud " style="width: 75px; height: 75px;" />
+          <h2 class="fa-2xl" style="color: #F8939C;">Ice Cream Menu</h2>
+          <img src="Vector (1).png" id="kb" style="width: 55px; height: 55px;" />
+
+          <img src="Group 1000001886.png" class="icee" style="width: 65px; height: 65px;" />
+        </div>
+
+        <!-- 🔹 Menu Row -->
+        <div class="row my-4 align-items-center">
+          <!-- Ice cream menu columns -->
+          <div class="col-12 col-md-7">
+            <div class="row">
+              <!-- Column 1 -->
+              <div class="col-12 col-sm-6 col-md-4">
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Ice Cream Vanilla</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Ice Cream Chocolate</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Ice Cream Caramel</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Ice Cream Latus</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Cheesecake</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Ferrero</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Pistachio</p>
+              </div>
+
+              <!-- Column 2 -->
+              <div class="col-12 col-sm-6 col-md-4">
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Dark Chocolate</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Tiramisu</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Frizzi Pop Vanilla</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Apple with Biscoff</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Chocolate Mint</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Snickers</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> White Chocolate with
+                  Hazelnut</p>
+              </div>
+
+              <!-- Column 3 -->
+              <div class="col-12 col-sm-6 col-md-4">
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Oreo</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Kinder</p>
+                <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Rafaello</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 🔹 Image column -->
+          <div class="col-12 col-md-5 text-center mt-3 mt-md-0">
+            <img src="Clip path group.png" class="img-fluid" alt="Ice Cream Image">
+          </div>
+        </div>
+
+      </div>
+      <hr class="mx-auto" style="height: 1px; width: 80%;  background-color: #dc3545; border: none;">
+      <div class="row">
+        <div class="col-12 d-flex justify-content-around prbox">
+          <div class="col-4 pri col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img src="Clip path group.png"
+              style="width: 20px;">Small <a class="fa-xl" style="color: #07472E;"> 10.00 AED</a></div>
+          <div class="col-4 pri col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img src="Clip path group.png"
+              style="width: 30px;">Medium<a class="fa-xl" style="color: #07472E;">15.00AED</a></div>
+          <div class="col-4 pri col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img src="Clip path group.png"
+              style="width: 40px;">Large <a class="fa-xl" style="color: #07472E;"> 20.00 AED</a></div>
+        </div>
+      </div>
+
+  </section>
+
+  <section class="container-fluid my-5 zu ">
+    <div class="container bg-light my-3">
+      <div class="row">
+        <h2 class="text-end">Iced Cofee</h2>
+      </div>
+      <div class="row ">
+        <div class="col-12 d-flex justify-content-around  text-center caa ">
+          <div class="col-3"><img src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu 1.png"
+              class="img-fluid"></div>
+          <div class="col-12 d-flex ">
+            <div class="col-12 col-sm-6 col-md-3">
+              <div class="ssss">Spanish Cofee</div>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Iced Classic Latte &nbsp; &nbsp;<i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Iced Pistachio Latte <i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Iced Rose latte &nbsp; &nbsp; &nbsp; <i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i></p>
+              
+            </div>
+            <div class="col-12 col-sm-6 col-md-3 ">
+              <div class="sss">Frappucciano</div>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Vanilla Frappe &nbsp; &nbsp;<i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Caramel Frappe &nbsp;<i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Chocolate Frappe<i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Cofee Toffe &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Pistachio Frappe &nbsp;<i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-2">
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Americano <i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Espresso &nbsp; &nbsp; <i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Latte &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Mocha &nbsp; &nbsp; &nbsp; &nbsp;<i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i></p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;">Cofee Tofee <i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-12 d-flex justify-content-around prbox">
+          <div class="col-4 pri col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img
+              src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu 1.png" style="width: 20px;">Small <a
+              class="fa-xl" style="color: #07472E;"> 10.00 AED</a></div>
+          <div class="col-4 pri col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img
+              src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu 1.png" style="width: 30px;">Medium<a
+              class="fa-xl" style="color: #07472E;"> 15.00 AED</a></div>
+          <div class="col-4 pri col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img
+              src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu 1.png" style="width: 40px;">Large <a
+              class="fa-xl" style="color: #07472E;"> 20.00 AED</a></div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Mobile view code uper part -->
+
+  <section class="container-fluid d-md-none py-1" id="wfwf" style="background-color: #FFE8EA;">
+    <div class="container bg-light py-3 my-4">
+      <div class="row">
+        <div class="col-12 d-flex align-items-center">
+          <img src="Vector (1).png" class=" col-4" style="width: 55px; height: 55px;" />
+          <h2 class="col-6 text-center">Iced Cofee</h2>
+        </div>
+        <div class="row">
+          <div class="col-12">
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Americano </p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Espresso</p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Latte</p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Mocha</p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Cofee Tofee</p>
+            <div class="ssss px-2 text-center">Spanish Cofee</div>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;">Iced Classic Latte &nbsp; &nbsp;<i class="fa-solid fa-star fa-lg"
+                style="color: #faa8ac;"></i></p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;">Iced Pistachio Latte <i class="fa-solid fa-star fa-lg"
+                style="color: #faa8ac;"></i></p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;">Iced Rose latte &nbsp; &nbsp; &nbsp; <i class="fa-solid fa-star fa-lg"
+                style="color: #faa8ac;"></i></p>
+            <div class="sss px-2 text-center">Frappucciano</div>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"> <i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Vanilla Frappe
+            </p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"> <i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Caramel Frappe
+            </p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Chocolate Frappe
+            </p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"> <i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Cofee Toffe</p>
+            <p class="etems text-center" style="color: #F8939C; font-weight: 500;"> <i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>Pistachio Frappe
+            </p>
+            <img src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu 1.png" class="img-fluid px-3">
+
+            <div class="col-12">
+              <div class="prii col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img
+                  src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu 1.png" style="width: 20px;">Small <a
+                  class="fa-xl" style="color: #07472E;"> 16.00 AED</a></div>
+              <div class="prii col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img
+                  src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu 1.png" style="width: 30px;">Medium<a
+                  class="fa-xl" style="color: #07472E;"> 18.00 AED</a></div>
+              <div class="prii col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img
+                  src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu 1.png" style="width: 40px;">Large <a
+                  class="fa-xl" style="color: #07472E;"> 14.00 AED</a></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Hot Cofee Section -->
+  <section class="container-fluid">
+    <div class="container">
+      <div class="text-danger d-flex justify-content-between align-items-center">
+        <h2>Hot Cofee</h2>
+        <img src="Group 1000001886.png" style="width: 80px;" class="d-none d-md-block">
+        <img src="Vector (1).png" style="width: 60px;" class="d-xl-none d-sm-block">
+      </div>
+      <div class="row">
+        <div class="col-12 d-flex justify-content-between hotcofee">
+          <div class="row">
+            <!-- Column 1 -->
+            <div class="col-12 mol-sm-6 col-md-6">
+              <div class="ssss px-2 text-center">Black Cofee</div>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Espresso</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> (Single, Double)</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Restretto shot</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Americano</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Long Black</p>
+
+            </div>
+            <!-- Column 2 -->
+            <div class="col-12 mol-sm-6 col-md-6">
+              <div class="sss px-2 text-center">Lattee Cofee</div>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> latte</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Cappuccino</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Macha</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Cofee Tofee</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Flat White</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Cortado</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Macchiato</p>
+
+            </div>
+            <!-- Column 3 -->
+            <div class="col-12 mol-sm-6 col-md-6">
+              <div class="ssss px-2 text-center">Spanish Cofee</div>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Classic</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Postachio Latte</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Rose Latte</p>
+             
+            </div>
+            <!-- Column 4 -->
+            <div class="col-12 mol-sm-6 col-md-6">
+              <div class="sss px-2 text-center">Signature Menu</div>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Hot Chocolate</p>
+              
+            </div>
+          </div>
+          <div class="col-md-5 col-sm-12 mx-auto">
+            <img src="image 78.png" class="img-fluid dff" style="width: 500px;">
+          </div>
+
+        </div>
+      </div>
+      <hr class="mx-auto" style="height: 1px; width: 80%;  background-color: #dc3545; border: none;">
+      <div class="row">
+        <div class="col-12 d-flex justify-content-around prbox">
+          <div class="col-4 pri col-12 d-flex align-items-center bg-white" style="color: #F8939C; font-weight: 500;"><img
+              src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu (1) 3.png" style="width: 30px;">Medium<a
+              class="fa-xl" style="color: #07472E;"> 12.00 AED</a></div>
+          <div class="col-4 pri col-12 d-flex align-items-center" style="color: #F8939C; font-weight: 500;"><img
+              src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu (1) 3.png" style="width: 40px;">Large <a
+              class="fa-xl" style="color: #07472E;"> 16.00 AED</a></div>
+        </div>
+
+
+      </div>
+  </section>
+
+  <!-- Pastry Section -->
+  <section class="container-fluid my-5  py-3">
+    <div class="container bg-white p-2">
+      <div class="row">
+        <div class="col-12 d-flex justify-content-between">
+          <img src="Group 1000001886.png" style="width: 80px;" class="d-none d-md-block">
+          <h2 class="">Pastry</h2>
+          <img src="Vector (1).png" style="width: 60px;" class="d-block d-md-none">
+        </div>
+      </div>
+      <div class="row ">
+        <div class="col-12 d-flex justify-content-around  text-center spdc ">
+          <div class="col-sm-12 col-md-3"><img src="Green Pastel and Dark Green Cute Abstract Ice Cream Menu (2) 1.png"
+              class="img-fluid"></div>
+          <div class="col-sm-12 d-flex justify-content-center spdcddd">
+            <div class="col-sm-12 col-md-4 p-2">
+              <p class="etems text-center d-none d-md-block" style="color: #F8939C; font-weight: 500;">Tiramisu &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i>
+              </p>
+              <p class="etems text-center d-none d-md-block" style="color: #F8939C; font-weight: 500;">Raspberry Cheesecake &nbsp;<i
+                  class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              <p class="etems text-center d-md-none" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i>Tiramisu</p>
+              <p class="etems text-center d-md-none" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i>Raspberry Cheesecake</p>
+              
+            </div>
+
+            <div class="col-sm-12 col-md-4 p-2">
+              <p class="etems text-center d-none d-md-block" style="color: #F8939C; font-weight: 500;">Blueberry Tart <i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i></p>
+              <p class="etems text-center d-none d-md-block" style="color: #F8939C; font-weight: 500;">Lemon &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <i
+                  class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i></p>
+              <p class="etems text-center d-md-none" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i>Blueberry Tart</p>
+              <p class="etems text-center d-md-none" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg"
+                  style="color: #faa8ac;"></i>Lemon</p>
+              
+            </div>
+
+          </div>
+
+
+
+
+        </div>
+
+      </div>
+      <div class="row py-2">
+        <div class="col-12 d-flex justify-content-around prbox">
+          <div class="col-4 pri col-12 d-flex align-items-center" style="background-color: #FFE8EA;    "><img
+              src="norotate.png" style="width: 40px;"><a class="fa-xl" style="color: #07472E;"> 25.00 AED</a></div>
+        </div>
+
+
+      </div>
+
+
+
+      <div class="row">
+        <div class="col-12 d-flex justify-content-between">
+          <h2 class="">Mini Pastry</h2>
+          <img src="Vector (1).png" style="width: 60px;" class="d-none d-md-block">
+        </div>
+      </div>
+
+
+      <div class="row ">
+        <div class="col-12 d-flex justify-content-between  text-center  spdcd">
+          <div class="col-sm-6 d-flex justify-content-center spdcddd ">
+            <div class="col-sm-12 p-1">
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Mini Pecan Tart</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Mini Rasbery Biancaneve
+              </p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Mini Hazelnut Choux</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Choux Chantilly</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Mini Choux Postachio</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Mini Choux Cofee</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Delizia Allo Fragola</p>
+              <p class="etems" style="color: #F8939C; font-weight: 500;"><i class="fa-solid fa-star fa-lg" style="color: #faa8ac;"></i> Mini Mascorpone E Lamponi
+              </p>
+
+            </div>
+
+          </div>
+          <div class="col-sm-4 "><img src="Mini pastry.png" class="img-fluid"></div>
+
+        </div>
+   </div>
+
+      <div class="row py-2">
+        <div class="col-12 d-flex justify-content-around prbox">
+          <div class="col-4 pri col-12 d-flex align-items-center" style="background-color: #FFE8EA;"><img
+              src="norotate.png" style="width: 40px;"><a class="fa-xl" style="color: #07472E;"> 06.00 AED</a></div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="container-fluid my-4">
+  <div class="container pcarditems">
+    <div class="row g-3">
+
+      <!-- Card 1 -->
+      <div class="col-xl-4 col-md-12">
+        <div class="card custom-card" id="pcard" style="border-radius: 30px; overflow: hidden;">
+
+          <div class="card-header cardheading text-center">
+            <h2 class="text-white">Chushers</h2>
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between">
+
+            <div>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Strawberries</p>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Passion Fruit</p>
+            </div>
+
+            <button class="psid fa-xl price-btn" style="color: #07472E;">18.00 AED</button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-xl-4 col-md-12">
+        <div class="card custom-card" id="pcard" style="border-radius: 30px; overflow: hidden;">
+
+          <div class="card-header cardheading text-center">
+            <h2 class="text-white">Smoothie</h2>
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between">
+
+            <div>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Blueberry</p>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Raspberry</p>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Strawberries</p>
+            </div>
+
+            <button class="psid fa-xl price-btn" style="color: #07472E;">20.00 AED</button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-xl-4 col-md-12">
+        <div class="card custom-card" id="pcard" style="border-radius: 30px; overflow: hidden;">
+
+          <div class="card-header cardheading text-center">
+            <h2 class="text-white">Bakery</h2>
+          </div>
+
+          <div class="card-body text-center d-flex flex-column justify-content-between">
+
+            <div>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Croissant Plain</p>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Croissant Butter</p>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Croissant Almond</p>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Loaded Croissant Pistachio</p>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Caramel Strawberry</p>
+              <p class="card-text item" style="color: #F8939C; font-weight: 500;">Nutella Strawberry</p>
+            </div>
+
+            <button class="psid fa-xl price-btn" id="scardbtn" style="color: #07472E;">18.00 AED</button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+    <div style="display: flex; flex-direction: column;">
+
+    <div class="footer">
+      <div class="lft">
+        <h3 class="pink">Frozen Flakes Cafe</h3>
+        <a style="font-size: 17px; color: gray; ">Join Us On A Delicious Adventure Where Every Scoop Tells A Tale Of Craftsmanship And Delight And Delicious
+          Flavors.</a>
+        <br>
+        <i class="fa-brands fa-instagram fa-lg" style="color: #f78d96;"></i>
+
+      </div>
+      <div class="centr">
+        <h5>Contact Us</h5>
+        <i class="fa-solid fa-phone fa-sm" style="color: gray;"></i><a style="font-size: 17px; color: gray;">+971-52-891-4440</a>
+        <br>
+        <i class="fa-solid fa-location-arrow fa-sm" style="color: gray;"></i><a style="font-size: 17px; color: gray;">Al Rafah - Sheikh Mohammed bin Salem St - Ras al Khaimah -
+          United Arab Emirates.</a>
+        <br>
+        <div class="infosec" style="display: flex; align-items: center;"><i class="fa-solid fa-share fa-sm" style="color: gray;"></i><a style="font-size: 17px; color: gray;"> info@frozenflakes.com</a></div>
+        <!-- <i class="fa-solid fa-share fa-sm"></i><a style="font-size: 17px;"> info@frozenflakes.com</a> -->
+
+      </div>
+      <div class="ri8t">
+        <a style="font-weight: bold; text-decoration: underline; font-size: 17px;">Instructions:</a><abbr style="color: gray;">To install <b>Frozen Flakes</b>
+          app. Simply, open Google lens your on mobile phone. Scan the QR code and wait for it to be recognized. Click
+          the link and install the app.</abbr>
+        <br>
+        <img src="frame.png" style="width: 120px; ">
+      </div>
+    </div>
+    <hr class="hrlinee">
+    <div class="copy">
+      <div class="copc">
+        <a style="font-size: 2vw; font-weight: 400; ">Copyright © 2024 Frozen Flakes Cafe All Rights Reserved.</a>
+      </div>
+    </div>
+    </div>
+  
+  <script>
+    function myFunction() {
+      var x = document.getElementById("nav");
+      if (x.style.display === "flex") {
+        x.style.display = "none";
+      } else {
+        x.style.display = "flex";
+      }
+    }
+    function makeActive(btn) {
+      document.querySelectorAll(".btn").forEach((b) => {
+        b.classList.remove("btn-primary");
+        b.classList.add("btn-outline-primary");
+      });
+      btn.classList.remove("btn-outline-primary");
+      btn.classList.add("btn-primary");
+    }
+  </script>
+</body>
+
+</html>

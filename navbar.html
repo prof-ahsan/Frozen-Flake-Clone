@@ -1,0 +1,196 @@
+<div class="nav">
+    <div>
+      <img src="logo.svg" alt="Frozen Flakes Logo" width="120px" />
+    </div>
+    <div class="navlinks">
+      <li><a href="" style="color: #ff1b59">Home</a></li>
+      <li><a href="">About Us</a></li>
+      <li><a href="">Menu</a></li>
+      <li><a href="">Products</a></li>
+      <li><a href="">Feedback</a></li>
+    </div>
+    <div class="bb">
+      <button class="btns">Contact Us</button>
+      <button class="btns">Register</button>
+      <span class="menuu"><i class="fa-solid fa-bars fa-2xl" onclick="myFunction()" style="color: #ff1b59"></i></span>
+
+    </div>
+  </div>
+  <div class="mobnav" id="nav">
+    <div>
+      <img src="slogo.png" style="width: 50px;">
+      <!-- <i  class="fa-solid fa-xmark fa-lg" style="color: #fbdadd;"></i> -->
+    </div><br>
+    <div style="color: #FF0000;">
+      <a><i class="fa-regular fa-house fa-sm" style="color: #ff0000;"></i>Home</a>
+    </div>
+    <!-- <a><i class="fa-light fa-house-blank fa-xs" style="color: #ff1b59;"></i>Home</a> -->
+    <hr>
+    <!-- <div class="hrline"></div> -->
+     <div>
+      <a><i class="fa-solid fa-circle-info fa-sm"></i> About Us</a>
+     </div>
+    <!-- <a><i style="color: #ff0000;" class="fa-thin fa-circle-info fa-lg"></i> About Us</a> -->
+    <hr>
+    <a><i class="fa-solid fa-table-cells-large fa-sm"></i>Menu</a>
+    <hr>
+    <a><i class="fa-solid fa-cart-shopping fa-sm"></i>Products</a>
+    <hr>
+    <a><i class="fa-regular fa-message fa-sm"></i>Feedback</a>
+    <hr>
+    <button class="btn4">Contact Us</button>
+    <button class="btn4">Register</button>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        font-family: "Ubuntu", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+}
+.nav{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: #FBDADD;
+        padding: 7px 0;
+     }
+.navlinks{
+        display: flex;
+
+        gap: 20px;
+        list-style: none;
+        
+        
+}
+ li > a{
+        text-decoration: none;
+        color: #5E5152;
+        font-size: 22px;
+        font-weight: 500;
+        
+}
+li > a:hover{
+        color: black;
+        text-decoration: none;
+        transition: 0.3s;
+}
+.btns{
+        background-color: #F8939C;
+        padding: 8px 15px;
+        font-size: 17px;
+        color: rgb(252, 249, 249);
+        border-radius: 20px;
+        border: none;
+        margin: 0px 5px;
+}
+.btns:hover{
+        background-color: #FBDADD;
+        color: black;
+        cursor: pointer;
+        box-shadow: 5px 4px 8px grey;
+        transition: 0.3s;
+}
+.menuu{
+        display: none;
+}
+.smhero{
+        display: none;
+}
+@media (max-width: 900px) {
+        .nav{
+                justify-content: space-between;
+                padding: 0px 20px;
+                display: none;
+                
+        }
+        .navlinks{
+                display: none;
+        }
+        .btns{
+                display: none;
+        }
+        .menuu{
+                display: block;
+        }
+}
+/* mobile nav */
+#nav{
+        /* border: 2px solid black; */
+        width: 150px;
+        height: 356.7px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center; 
+         /* position: relative; */
+         
+        float: right;
+        top: 50px;
+        right: 30px;
+        background-color: #FFFFFF;
+        margin: 5px;
+        display: none; 
+        position: fixed;
+        z-index: 1001;
+        border-radius: 20px;
+        padding: 5px;
+        line-height: 7px;
+         transition: right 0.4s ease-in-out;
+}
+/* #nav.active {
+  right: 250px; 
+  
+} */
+hr{
+        color: black;
+        /* border: linear-gradient(to right, #FFFFFF, #F9C5BF, #FFFFFF); */
+        height: 0px;
+        width: 100px;
+        /* border: 1px; */
+        /* border: 1px solid; */
+
+border-image-source: linear-gradient( #FFFFFF 0%, #F9C5BF 42%, #FFFFFF 100%);
+
+
+}
+div > a{
+        font-size: 12px;
+}
+
+.btn4{
+        background-color: #F8939C;
+        padding: 10px 15px;
+        font-size: 12px;
+        color: rgb(252, 249, 249);
+        border-radius: 20px;
+        border: none;
+        margin: 5px 0;
+        cursor: pointer;
+}
+@media (max-width: 400px) {
+    .nav{
+        width: 398px;
+    }
+    
+}
+
+
+
+
+
+
+
+    </style>
+    <script>
+        function myFunction() {
+        var x = document.getElementById("nav");
+        if (x.style.display === "flex") {
+          x.style.display = "none";
+        } else {
+          x.style.display = "flex";
+        }
+      }
+    </script>
+
+  </div>
